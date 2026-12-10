@@ -1,0 +1,26 @@
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Keep Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+.kotlin/
+
+# macOS
+.DS_Store
+
+# Local configuration
+local.properties
+
+# VS Code
+.vscode/
