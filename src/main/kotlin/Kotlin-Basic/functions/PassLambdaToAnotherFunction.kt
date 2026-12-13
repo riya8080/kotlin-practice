@@ -1,4 +1,4 @@
-package functions
+package `Kotlin-Basic`.functions
 
 /**
  * Passing a lambda to another function

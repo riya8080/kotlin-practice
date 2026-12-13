@@ -1,4 +1,4 @@
-package functions
+package `Kotlin-Basic`.functions
 
 fun studentDetails(
     name: String,

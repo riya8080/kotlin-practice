@@ -1,4 +1,4 @@
-package collection
+package `Kotlin-Basic`.collection
 
 fun main() {
     //Read-only list

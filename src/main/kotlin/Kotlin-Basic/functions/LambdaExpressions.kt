@@ -1,4 +1,4 @@
-package functions
+package `Kotlin-Basic`.functions
 
 /**
  * A lambda expression is an anonymous function(a function without a name)

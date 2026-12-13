@@ -1,4 +1,4 @@
-package collection
+package `Kotlin-Basic`.collection
 
 /*
 Set : Whereas lists are ordered and allow duplicate items,
