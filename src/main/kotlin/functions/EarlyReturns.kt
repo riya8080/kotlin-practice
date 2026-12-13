@@ -14,9 +14,31 @@ fun checkEmployeeAge(age: Int) {
     println("Employee is eligible")
 }
 
+val registeredUsernames = mutableListOf("john_doe","jane_smith")
+val registeredEmails = mutableListOf("john@example","jane@example.com")
+
+fun registerUser(username: String, email: String): String {
+    if(username in registeredUsernames){
+        return "Username already taken. Please choose a diffrent username."
+    }
+
+    if(email in registeredEmails){
+        return "Email is already registered. Please use a diffrent email."
+    }
+
+    registeredUsernames.add(username)
+    registeredEmails.add(email)
+
+    return "User registered successfully: $username"
+}
+
 fun main(){
     checkEmployeeAge(16)
     checkEmployeeAge(25)
+
+    println(registerUser("john_doe","newjohn@example.com"))
+    println(registerUser("new_user","newuser@example.com"))
+
 }
 
 /*Note
